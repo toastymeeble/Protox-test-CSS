@@ -3515,7 +3515,7 @@ img {
 }
 
 .weaponSlot {
-    align-items: center;
+    align-items: left;
     color: rgb(var(--text-color));
     display: flex;
     filter: drop-shadow(4px 4px 0 rgba(var(--background-color), 1));
