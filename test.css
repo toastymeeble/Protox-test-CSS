@@ -18035,3 +18035,23 @@ button:focus-within {
     font-weight: 600;
     line-height: 1rem
 }
+
+.killerinfoContainer {
+    align-items: center;
+    display: flex;
+    gap: .75rem
+}
+
+.killerInfo:before {
+    display: none !important;
+}
+.killerInfo {
+    background: transparent !important;
+    border-radius: var(--corner-rounding);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: .35rem;
+    padding: .35rem;
+    width: fit-content
+}
