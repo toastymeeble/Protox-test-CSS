@@ -18018,6 +18018,12 @@ button:focus-within {
     box-shadow: none !important;
 }
 
+.healthDisplay:before,
+.healthDisplay.darkBackgroundStyle:before {
+    display: none !important;
+}
+
+
 .playerHealth {
     margin-left: auto
 }
