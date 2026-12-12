@@ -3493,7 +3493,7 @@ img {
     display: flex;
     font-weight: 500;
     height: 2.5rem;
-    justify-content: center
+    justify-content: left
 }
 
 .timeDisplay {
