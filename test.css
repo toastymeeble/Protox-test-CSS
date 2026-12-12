@@ -17971,6 +17971,9 @@ button:focus-within {
 .teamTimeDisplay .teamScore > * {
     margin: 0 auto !important;
     text-align: center !important;
+    font-size: 24px !important;
+    line-height: 1 !important;
+    height: auto !important;
 }
 
 /* Remove the 3D top/bottom border pseudo-elements */
@@ -17982,17 +17985,13 @@ button:focus-within {
 
 /* 2. Color the text (and any inner text elements) with the team colors */
 .teamTimeDisplay .scoreTeamRed,
-.teamTimeDisplay .scoreTeamRed > * {
+.teamTimeDisplay .scoreTeamRed * {
     color: rgb(var(--teamRedColor)) !important;
-    font-size: 24px !important;
-    line-height: 1 !important;
-    height: auto !important;
+    
 }
 
 .teamTimeDisplay .scoreTeamBlue,
-.teamTimeDisplay .scoreTeamBlue > * {
+.teamTimeDisplay .scoreTeamBlue * {
     color: rgb(var(--teamBlueColor)) !important;
-    font-size: 24px !important;
-    line-height: 1 !important;
-    height: auto !important;
+    
 }
