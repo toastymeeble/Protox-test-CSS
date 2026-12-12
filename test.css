@@ -17938,35 +17938,48 @@ button:focus-within {
     white-space: nowrap !important;
     filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85)) !important;
 }
-/* 1. Strip backgrounds, borders, and fixed widths from both team scores */
-.teamScore,
-.scoreTeamRed,
-.scoreTeamBlue {
-    background: transparent !important;
+
+
+
+/* 1. Strip backgrounds and force flexbox centering on the boxes AND inner text */
+.teamTimeDisplay .teamScore,
+.teamTimeDisplay .scoreTeamRed,
+.teamTimeDisplay .scoreTeamBlue {
+    background: none !important;
+    background-color: transparent !important;
     box-shadow: none !important;
     display: flex !important;
     align-items: center !important;
     justify-content: center !important;
     text-align: center !important;
     width: auto !important;
-    min-width: 2rem !important;
+    min-width: 2.5rem !important;
     padding: 0 0.5rem !important;
+    font-size: 1.65rem !important;
     font-weight: 700 !important;
-    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85)) !important;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.9)) !important;
+}
+
+/* Force any inner span/div inside the score box to center too */
+.teamTimeDisplay .teamScore > * {
+    margin: 0 auto !important;
+    text-align: center !important;
 }
 
 /* Remove the 3D top/bottom border pseudo-elements */
-.teamScore:before,
-.scoreTeamRed:before,
-.scoreTeamBlue:before {
+.teamTimeDisplay .teamScore:before,
+.teamTimeDisplay .scoreTeamRed:before,
+.teamTimeDisplay .scoreTeamBlue:before {
     display: none !important;
 }
 
-/* 2. Apply each team's original background color to the text */
-.scoreTeamRed {
+/* 2. Color the text (and any inner text elements) with the team colors */
+.teamTimeDisplay .scoreTeamRed,
+.teamTimeDisplay .scoreTeamRed * {
     color: rgb(var(--teamRedColor)) !important;
 }
 
-.scoreTeamBlue {
+.teamTimeDisplay .scoreTeamBlue,
+.teamTimeDisplay .scoreTeamBlue * {
     color: rgb(var(--teamBlueColor)) !important;
 }
