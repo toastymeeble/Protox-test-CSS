@@ -17984,9 +17984,15 @@ button:focus-within {
 .teamTimeDisplay .scoreTeamRed,
 .teamTimeDisplay .scoreTeamRed * {
     color: rgb(var(--teamRedColor)) !important;
+    font-size: 24px !important;
+    line-height: 1 !important;
+    height: auto !important;
 }
 
 .teamTimeDisplay .scoreTeamBlue,
 .teamTimeDisplay .scoreTeamBlue * {
     color: rgb(var(--teamBlueColor)) !important;
+    font-size: 24px !important;
+    line-height: 1 !important;
+    height: auto !important;
 }
