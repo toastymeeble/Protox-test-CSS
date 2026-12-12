@@ -3511,7 +3511,7 @@ img {
 .weaponDisplay {
     bottom: 3rem;
     position: fixed !important;
-    right: 3rem
+    right: 10rem
 }
 
 .weaponSlot {
