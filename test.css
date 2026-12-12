@@ -3508,7 +3508,7 @@ img {
     background: rgba(var(--background-color), var(--hud-panel-alpha))
 }
 
-/*.weaponDisplay {
+.weaponDisplay {
     bottom: 3rem;
     position: fixed !important;
     right: 10rem
@@ -3574,7 +3574,7 @@ img {
     align-items: flex-end;
     display: flex;
     flex-direction: column
-}*/
+}
 
 #settingsModal.settingsSliderPreview {
     backdrop-filter: none;
@@ -17836,4 +17836,13 @@ button:focus-within {
     .notyf__dismiss {
         width: 56px
     }
+}
+
+.selectedWeaponHolder {
+    position: fixed !important;
+    bottom: 3rem !important;
+    left: 50% !important;
+    right: auto !important;
+    transform: translateX(-50%) !important;
+    z-index: 999 !important;
 }
