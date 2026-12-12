@@ -17894,3 +17894,29 @@ button:focus-within {
 .selectedWeaponIcon {
     transform: none !important;
 }
+
+
+/* 1. Center the top timer & team scores container */
+.teamTimeDisplay {
+    position: fixed !important;
+    top: 1.5rem !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    justify-content: center !important;
+}
+
+/* 2. Remove background/box from the timer and add a drop shadow */
+.timeDisplay {
+    background: transparent !important;
+    box-shadow: none !important;
+    justify-content: center !important;
+    align-items: center !important;
+    width: auto !important;
+    padding: 0 0.5rem !important;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85)) !important;
+}
+
+/* Hide the 3D top/bottom border pseudo-element on the timer */
+.timeDisplay:before {
+    display: none !important;
+}
