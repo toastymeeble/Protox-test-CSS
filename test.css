@@ -18041,7 +18041,9 @@ button:focus-within {
     display: flex;
     gap: .75rem
 }
-
+.killerInfoContainer:before {
+    display: none !important;
+}
 .killerInfo:before {
     display: none !important;
 }
