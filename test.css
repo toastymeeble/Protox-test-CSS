@@ -1561,7 +1561,7 @@ img {
 }
 
 .killerInfo {
-    background: rgba(var(--background-color));
+    background: transparent !important;
     border-radius: var(--corner-rounding);
     box-sizing: border-box;
     display: flex;
