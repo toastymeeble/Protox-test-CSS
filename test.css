@@ -3439,7 +3439,7 @@ img {
 }
 
 .teamTimeDisplay {
-    align-items: right;
+    align-items: center;
     display: flex;
     gap: 1rem;
     left: 0%;
