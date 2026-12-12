@@ -17926,8 +17926,11 @@ button:focus-within {
     filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85)) !important;
 }
 
-.timeDisplay * {
-    font-size: 3rem !important; /* Increase or decrease this number */
+.timeDisplay > * {
+    font-size: 48px !important;
+    line-height: 1 !important;
+    height: auto !important;
+
 }
 
 .timeDisplay:before {
