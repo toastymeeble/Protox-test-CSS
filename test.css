@@ -17995,3 +17995,36 @@ button:focus-within {
     color: rgb(var(--teamBlueColor)) !important;
     
 }
+
+.healthDisplay {
+    border-radius: var(--corner-rounding);
+    bottom: 3rem;
+    box-sizing: border-box;
+    color: rgb(var(--text-color));
+    display: flex;
+    flex-direction: column;
+    font-weight: 600;
+    gap: .75rem;
+    height: 5rem;
+    justify-content: space-between;
+    left: 3rem;
+    padding: .75rem;
+    position: fixed !important;
+    width: 22rem
+}
+
+.healthDisplay.darkBackgroundStyle {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.playerHealth {
+    margin-left: auto
+}
+
+.healthInfo {
+    display: flex;
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1rem
+}
