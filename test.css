@@ -17927,7 +17927,7 @@ button:focus-within {
 }
 
 .timeDisplay > * {
-    font-size: 48px !important;
+    font-size: 32px !important;
     line-height: 1 !important;
     height: auto !important;
 
