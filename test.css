@@ -3442,7 +3442,7 @@ img {
     align-items: right;
     display: flex;
     gap: 1rem;
-    /*left: 50%;*/
+    left: 50%;
     position: fixed;
     top: 1.5rem;
     transform: translateX(-50%)
