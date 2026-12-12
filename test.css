@@ -1593,7 +1593,7 @@ img {
     background: rgba(var(--text-color), .1);
     height: 1.25rem;
     overflow: hidden;
-    width: 100%
+    width: 200%
 }
 
 .healthBarFill {
