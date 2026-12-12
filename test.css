@@ -3508,7 +3508,7 @@ img {
     background: rgba(var(--background-color), var(--hud-panel-alpha))
 }
 
-.weaponDisplay {
+/*.weaponDisplay {
     bottom: 3rem;
     position: fixed !important;
     right: 10rem
@@ -3574,7 +3574,7 @@ img {
     align-items: flex-end;
     display: flex;
     flex-direction: column
-}
+}*/
 
 #settingsModal.settingsSliderPreview {
     backdrop-filter: none;
