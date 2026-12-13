@@ -18172,3 +18172,18 @@ button:focus-within {
 .statDisplay {
     filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85)) !important;
 }
+
+/* Killfeed transparency and text drop shadow */
+.killFeedDisplay .killFeedItem,
+.killFeedDisplay .killFeedItem.subtleBackgroundStyle {
+    background: rgba(var(--background-color), 0) !important;
+    box-shadow: none !important;
+}
+
+.killFeedDisplay .killFeedItem:before {
+    display: none !important;
+}
+
+.killFeedContent {
+    filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.85)) !important;
+}
