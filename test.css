@@ -18151,6 +18151,6 @@ button:focus-within {
 
 /* Override the gray keybind badges (E, H, Z, B) */
 .skillBar .skillSlot.skillUnavailable .skillKeyIndicator {
-    background: rgba(var(--text-color), 0.45) !important;
+    background: rgba(var(--text-color), 1) !important;
     color: rgb(var(--background-color)) !important;
 }
