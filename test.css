@@ -17838,7 +17838,9 @@ button:focus-within {
     }
 }
 
-
+        /* ==========================
+        HUD / UI Tweaks
+        ========================== */
 
 /* 1. Center the container and stack items vertically (Ammo on top, Weapon below) */
 .selectedWeaponHolder {
@@ -17895,6 +17897,14 @@ button:focus-within {
     transform: none !important;
 }
 
+.weaponDisplay {
+    bottom: 3rem !important;
+    right: 3rem !important;
+}
+
+.weaponSlot {
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85)) !important;
+}
 
 /* 1. Center the top timer wrapper */
 .teamTimeDisplay {
