@@ -18116,7 +18116,7 @@ button:focus-within {
 }
 
 
-/* Make the POINTS box and skill squares 0.15 transparent with no shadows */
+/* Make POINTS box and all skill slots 0.30 transparent with theme color */
 .skillChargesDisplay,
 .skillChargesDisplay.subtleBackgroundStyle,
 .skillSlot,
@@ -18125,12 +18125,19 @@ button:focus-within {
     box-shadow: none !important;
 }
 
+/* Remove the 3D top/bottom border shadows */
 .skillChargesDisplay:before,
 .skillSlot:before {
     display: none !important;
 }
 
-/* Optional: Make the price badge (2, 3, 5, 8) transparent too */
+/* Match the bottom-right cost badges (2, 3, 5, 8) to the same 0.30 tint */
 .skillPrice {
-    background: rgba(var(--background-color), 0.25) !important;
+    background: rgba(var(--background-color), 0.30) !important;
+    box-shadow: none !important;
+}
+
+/* Keep icons and numbers crisp */
+.skillBar {
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85)) !important;
 }
