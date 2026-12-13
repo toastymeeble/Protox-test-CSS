@@ -18174,16 +18174,16 @@ button:focus-within {
 }
 
 /* Killfeed transparency and text drop shadow */
-.killFeedDisplay .killFeedItem,
-.killFeedDisplay .killFeedItem.subtleBackgroundStyle {
+.killfeedDisplay .killfeedItem,
+.killfeedDisplay .killfeedItem.subtleBackgroundStyle {
     background: transparent !important;
     box-shadow: none !important;
 }
 
-.killFeedDisplay .killFeedItem:before {
+.killfeedDisplay .killfeedItem:before {
     display: none !important;
 }
 
-.killFeedContent {
+.killfeedContent {
     filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.85)) !important;
 }
