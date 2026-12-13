@@ -18197,3 +18197,27 @@ button:focus-within {
 .killfeedContent {
     filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.85)) !important;
 }
+
+/* 1. Reload bar outer track (matches your 0.30 transparent theme) */
+.reloadBarContainer,
+.reloadProgressContainer,
+#reloadBar {
+    background: rgba(var(--background-color), 0.30) !important;
+    box-shadow: none !important;
+    border: none !important;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85)) !important;
+}
+
+.reloadBarContainer:before,
+.reloadProgressContainer:before,
+#reloadBar:before {
+    display: none !important;
+}
+
+/* 2. Inner reload fill bar (uses your theme's highlight/healthbar color) */
+.reloadBarFill,
+.reloadProgressBar,
+#reloadBarInner {
+    background: rgb(var(--highlight-color)) !important;
+    box-shadow: none !important;
+}
