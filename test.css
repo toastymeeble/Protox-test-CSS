@@ -18176,7 +18176,7 @@ button:focus-within {
 /* Killfeed transparency and text drop shadow */
 .killFeedDisplay .killFeedItem,
 .killFeedDisplay .killFeedItem.subtleBackgroundStyle {
-    background: rgba(var(--background-color), 0) !important;
+    background: transparent !important;
     box-shadow: none !important;
 }
 
