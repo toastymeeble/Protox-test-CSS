@@ -18114,3 +18114,23 @@ button:focus-within {
 .killerDisplay {
     filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.85)) !important;
 }
+
+
+/* Make the POINTS box and skill squares 0.15 transparent with no shadows */
+.skillChargesDisplay,
+.skillChargesDisplay.subtleBackgroundStyle,
+.skillSlot,
+.skillSlot.subtleBackgroundStyle {
+    background: rgba(var(--background-color), 0.30) !important;
+    box-shadow: none !important;
+}
+
+.skillChargesDisplay:before,
+.skillSlot:before {
+    display: none !important;
+}
+
+/* Optional: Make the price badge (2, 3, 5, 8) transparent too */
+.skillPrice {
+    background: rgba(var(--background-color), 0.25) !important;
+}
