@@ -18206,6 +18206,7 @@ button:focus-within {
     box-shadow: none !important;
     border: none !important;
     filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85)) !important;
+    transform: translate(-50%, -40px) !important;
 }
 
 .reloadBarContainer:before,
