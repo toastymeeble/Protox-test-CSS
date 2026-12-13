@@ -18075,3 +18075,33 @@ button:focus-within {
 #chatInput {
     filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.85)) !important;
 }
+
+
+/* Make the killer card & suicide box mostly transparent with no shadows */
+.killerInfo,
+.suicideInfo {
+    background: rgba(var(--background-color), 0.15) !important;
+    box-shadow: none !important;
+}
+
+.killerInfo:before,
+.suicideInfo:before {
+    display: none !important;
+}
+
+/* Make the inner profile card & banner transparent as well */
+.killerInfo .profileCard {
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.killerInfo .profileCard:before,
+.killerInfo .profileCard:after {
+    display: none !important;
+}
+
+/* Keep the killer's name, health text, and "ELIMINATED BY" readable */
+.killerDisplay {
+    filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.85)) !important;
+}
+
