@@ -18154,3 +18154,21 @@ button:focus-within {
     background: rgba(var(--text-color), 1) !important;
     color: rgb(var(--background-color)) !important;
 }
+
+
+/* Make Stat display mostly transparent with theme color */
+.statDisplay .hudStatWrapper,
+.statDisplay .hudStatWrapper.subtleBackgroundStyle {
+    background: rgba(var(--background-color), 0.3) !important;
+    box-shadow: none !important;
+}
+
+/* Remove the 3D top/bottom border shadows */
+.statDisplay .hudStatWrapper:before {
+    display: none !important;
+}
+
+/*Keep the icons and numbers sharp over bright maps */
+.statDisplay {
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85)) !important;
+}
