@@ -18142,13 +18142,15 @@ button:focus-within {
     filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.85)) !important;
 }
 
-/* Keep unaffordable skill icons crisp white instead of muddy gray */
-.skillUnavailable .skillIcon {
+/* Override unaffordable skill icons with higher specificity */
+.skillBar .skillSlot.skillUnavailable .skillIcon,
+.skillUnavailable img.skillIcon {
     filter: brightness(0) invert(1) !important;
-    opacity: 0.45 !important; /* Subtle fade so you still know it's locked */
+    opacity: 0.45 !important;
 }
 
-.skillUnavailable .skillKeyIndicator {
+/* Override the gray keybind badges (E, H, Z, B) */
+.skillBar .skillSlot.skillUnavailable .skillKeyIndicator {
     background: rgba(var(--text-color), 0.45) !important;
     color: rgb(var(--background-color)) !important;
 }
