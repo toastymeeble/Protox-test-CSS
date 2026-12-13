@@ -1505,7 +1505,7 @@ img {
 
 .eliminatedText {
     animation: fadeIn .3s ease-out;
-    color: #d93737;
+    color: #ff6289;
     font-size: 2.5rem;
     font-style: italic;
     font-weight: 800;
