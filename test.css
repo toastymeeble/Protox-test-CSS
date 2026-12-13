@@ -18058,3 +18058,25 @@ button:focus-within {
     padding: .35rem;
     width: fit-content
 }
+
+.chatContainer:before {
+    display: none !important;
+}
+#chatContainer {
+    background: transparent !important;
+    bottom: 9rem;
+    box-sizing: border-box;
+    color: rgba(var(--text-color));
+    left: 3rem;
+    max-height: 30rem;
+    position: fixed;
+    transition: all var(--primary-animation-time) var(--primary-animation-timing-function);
+    width: 22rem
+}
+
+#chatContainer,
+#chatMessagesElement {
+    border-radius: var(--corner-rounding);
+    display: flex;
+    flex-direction: column
+}
