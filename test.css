@@ -18078,9 +18078,11 @@ button:focus-within {
 
 
 /* Make the killer card & suicide box mostly transparent with no shadows */
+/* 1. Outer box matches the chat box transparency (0.15) */
 .killerInfo,
 .suicideInfo {
-    background: rgba(var(--background-color), 0.15) !important;
+    background: rgba(var(--background-color), 0.3) !important;
+    background-image: none !important;
     box-shadow: none !important;
 }
 
@@ -18089,19 +18091,26 @@ button:focus-within {
     display: none !important;
 }
 
-/* Make the inner profile card & banner transparent as well */
+/* 2. Strip the solid purple gradient & banner from the inner profile card */
 .killerInfo .profileCard {
     background: transparent !important;
+    background-image: none !important;
     box-shadow: none !important;
 }
 
 .killerInfo .profileCard:before,
 .killerInfo .profileCard:after {
+    content: none !important;
     display: none !important;
+    background: none !important;
 }
 
-/* Keep the killer's name, health text, and "ELIMINATED BY" readable */
+/* 3. Make the killer's health bar track slightly transparent too */
+.killerInfo .healthBar {
+    background: rgba(var(--text-color), 0.15) !important;
+}
+
+/* 4. Drop shadow on text so it's readable over the map */
 .killerDisplay {
     filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.85)) !important;
 }
-
