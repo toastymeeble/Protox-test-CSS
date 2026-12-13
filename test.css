@@ -18059,24 +18059,19 @@ button:focus-within {
     width: fit-content
 }
 
-.chatContainer:before {
-    display: none !important;
-}
+/* Make chat background mostly transparent while keeping its theme color */
 #chatContainer {
-    background: transparent !important;
-    bottom: 9rem;
-    box-sizing: border-box;
-    color: rgba(var(--text-color));
-    left: 3rem;
-    max-height: 30rem;
-    position: fixed;
-    transition: all var(--primary-animation-time) var(--primary-animation-timing-function);
-    width: 22rem
+    background: rgba(var(--background-color), 0.15) !important;
+    box-shadow: none !important;
 }
 
-#chatContainer,
-#chatMessagesElement {
-    border-radius: var(--corner-rounding);
-    display: flex;
-    flex-direction: column
+/* Remove the 3D top/bottom border shadow pseudo-element */
+#chatContainer:before {
+    display: none !important;
+}
+
+/* Keep the chat text readable over bright maps */
+.chatMessage,
+#chatInput {
+    filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.85)) !important;
 }
