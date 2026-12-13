@@ -18061,7 +18061,7 @@ button:focus-within {
 
 /* Make chat background mostly transparent while keeping its theme color */
 #chatContainer {
-    background: rgba(var(--background-color), 0.15) !important;
+    background: rgba(var(--background-color), 0.3) !important;
     box-shadow: none !important;
 }
 
