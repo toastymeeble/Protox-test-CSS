@@ -18289,7 +18289,7 @@ button:focus-within {
     left: auto !important;
     right: 2rem !important;
     text-align: right !important;
-    top: 1rem !important;
+    top: 0.5rem !important;
 }
 
 .statsContainer {
