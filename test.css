@@ -18474,3 +18474,128 @@ button:focus-within {
 .playButton:focus-visible {
     outline: 3px solid rgba(var(--highlight-color), .95) !important;
 }
+
+/* Main menu: make navigation, widgets, and selection states visibly HUD-themed */
+.navigationBar {
+    background: linear-gradient(180deg, rgba(var(--background-color), .98), rgba(var(--bg-darker-color), .96)) !important;
+    box-shadow: inset 0 -1px 0 rgba(var(--highlight-color), .16);
+}
+
+.navigationBar:before {
+    box-shadow: rgba(var(--highlight-shading-dark), .65) 0 3px 0 !important;
+}
+
+.navMenu {
+    background: rgba(var(--bg-darker-color), .55);
+    box-shadow: inset 0 0 0 1px rgba(var(--text-color), .08);
+}
+
+.navItem {
+    color: rgba(var(--text-color), .82);
+}
+
+.navItem:before {
+    background: linear-gradient(180deg, rgba(var(--bg-light-color), .94), rgba(var(--bg-darker-color), .9)) !important;
+    border-color: rgba(var(--text-color), .1) !important;
+}
+
+.navItem:not(.selectedNavItem):hover:before {
+    border-color: rgba(var(--highlight-color), .4) !important;
+}
+
+.navItem.selectedNavItem {
+    background: rgba(var(--highlight-color)) !important;
+    box-shadow: inset 0 1px 0 rgba(var(--highlight-shading-light), .8), 0 3px 0 rgba(var(--highlight-shading-dark), .8) !important;
+    color: rgba(var(--bg-darker-color)) !important;
+    outline: 1px solid rgba(var(--highlight-color), .55) !important;
+    outline-offset: -1px;
+}
+
+.navItem.selectedNavItem:before {
+    display: none !important;
+}
+
+.navItem:focus-visible,
+.navBank:focus-visible,
+.newsCarouselHolder:focus-visible,
+.levelRewardsWidget:focus-visible {
+    outline: 2px solid rgba(var(--highlight-color), .95) !important;
+    outline-offset: 2px;
+}
+
+.navBank {
+    background: linear-gradient(180deg, rgba(var(--background-color), .92), rgba(var(--bg-darker-color), .92)) !important;
+    box-shadow: inset 0 0 0 1px rgba(var(--highlight-color), .18), 0 3px 8px rgba(var(--darker-color), .25);
+}
+
+.navBank:hover {
+    background: rgba(var(--bg-lighter-color), .92) !important;
+}
+
+.navProfileCard .profileCard,
+.navProfileCard.profileCard {
+    box-shadow: inset 0 0 0 1px rgba(var(--highlight-color), .2), 0 8px 20px rgba(var(--darker-color), .35);
+}
+
+.navProfileCard:hover {
+    filter: brightness(1.06) !important;
+}
+
+.bottomRightHolder {
+    box-shadow: inset 0 0 0 1px rgba(var(--highlight-color), .2), 0 8px 20px rgba(var(--darker-color), .35) !important;
+}
+
+.levelRewardsWidget {
+    background: var(--hud-background-gradient) !important;
+    box-shadow: inset 0 0 0 1px rgba(var(--highlight-color), .2), 0 6px 16px rgba(var(--darker-color), .3) !important;
+}
+
+.lrProgressTrack {
+    background: rgba(var(--bg-darker-color), .9) !important;
+    box-shadow: inset 0 0 0 1px rgba(var(--text-color), .08);
+}
+
+.newsCarouselHolder:after {
+    box-shadow: inset 0 1px 1px rgba(var(--highlight-color), .38), inset 0 -1px 1px rgba(var(--highlight-color), .18) !important;
+}
+
+.newsCarouselHolder:hover:after {
+    box-shadow: inset 0 0 0 1px rgba(var(--highlight-color), .7) !important;
+}
+
+.newsCarouselDot.newsCarouselSelected {
+    background: rgba(var(--highlight-color)) !important;
+    box-shadow: 0 0 0 2px rgba(var(--highlight-color), .28);
+}
+
+.newsCarouselDot:hover {
+    outline-color: rgba(var(--highlight-color), .85) !important;
+}
+
+.battlepassAdvertisement {
+    box-shadow: inset 0 0 0 1px rgba(var(--highlight-color), .25), 0 8px 20px rgba(var(--darker-color), .3);
+}
+
+.mapBoxWrapper {
+    background: rgba(var(--bg-darker-color), .92) !important;
+    box-shadow: inset 0 0 0 1px rgba(var(--text-color), .1);
+}
+
+.mapInfoHolder {
+    background: linear-gradient(180deg, rgba(var(--bg-darker-color), .82), rgba(var(--darker-color), .94)) !important;
+    box-shadow: inset 0 1px 0 rgba(var(--text-color), .08);
+}
+
+.menuFooterLinks a:hover,
+.menuFooterLinks a:focus-visible,
+.menuFooterLinks span:hover,
+.menuFooterLinks span:focus-visible {
+    color: rgba(var(--highlight-color)) !important;
+    text-decoration-color: rgba(var(--highlight-color));
+}
+
+.menuFooterLinks a:focus-visible,
+.menuFooterLinks span:focus-visible {
+    outline: 1px solid rgba(var(--highlight-color), .8);
+    outline-offset: 3px;
+}
