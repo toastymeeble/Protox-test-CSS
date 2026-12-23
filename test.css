@@ -17947,9 +17947,12 @@ button:focus-within {
     display: none !important;
 }
 
-/* 3. Keep "Next Point in 0:00" centered directly underneath the timer */
+/* Keep the next-point timer centered at the top of the screen */
 .nextPointTimer {
     left: 50% !important;
+    position: fixed !important;
+    right: auto !important;
+    top: .75rem !important;
     transform: translateX(-50%) !important;
     text-align: center !important;
     white-space: nowrap !important;
