@@ -18289,14 +18289,14 @@ button:focus-within {
     left: auto !important;
     right: 2rem !important;
     text-align: right !important;
-    top: 0.5rem !important;
+    top: 3rem !important;
 }
 
 .statsContainer {
     left: auto !important;
-    right: 3rem !important;
+    right: 2rem !important;
     text-align: right !important;
-    top: 8rem !important;
+    top: 3rem !important;
 }
 
 .networkStatContainer {
