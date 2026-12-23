@@ -18340,3 +18340,137 @@ button:focus-within {
 .killFeedDisplay .killfeedItem {
     align-self: flex-end !important;
 }
+
+/* Menu screens: reuse the HUD palette without changing layout or behavior */
+#modalHolder .modalWrapper,
+.settingsContainer,
+.securityPanel,
+.changePassPanel,
+.recoveryCodesPanel,
+.twoFactorPanel,
+.captchaModalWrapper,
+.inventoryFilterModal,
+.purchaseModalWrapper,
+.confirmPopupWrapper,
+.loginViewPanel {
+    background: linear-gradient(180deg, rgba(var(--background-color), .96), rgba(var(--bg-darker-color), .96)) !important;
+    box-shadow: inset 0 0 0 1px rgba(var(--text-color), .08), 0 10px 24px rgba(var(--darker-color), .35) !important;
+    color: rgba(var(--text-color)) !important;
+}
+
+.bottomRightHolder,
+.escapePlayerList,
+.scoreboardTableWrapper,
+.endscreenTableWrapper {
+    background: linear-gradient(180deg, rgba(var(--background-color), .92), rgba(var(--bg-darker-color), .92)) !important;
+    box-shadow: inset 0 0 0 1px rgba(var(--text-color), .07), 0 8px 20px rgba(var(--darker-color), .3) !important;
+}
+
+.challengeHolder,
+.securitySection,
+.purchaseMessage,
+.settingsSearchBox,
+.filterTypeHeader,
+.inventoryFilterTypeHeader,
+.shopSectionHolder,
+.shopCreditItemHolder,
+.loadoutEmptySlot {
+    background: linear-gradient(180deg, rgba(var(--bg-light-color), .78), rgba(var(--bg-darker-color), .86)) !important;
+    box-shadow: inset 0 0 0 1px rgba(var(--text-color), .07) !important;
+}
+
+.classCard {
+    box-shadow: inset 0 0 0 1px rgba(var(--text-color), .07);
+}
+
+.scoreboard th {
+    border-bottom-color: rgba(var(--highlight-color), .45) !important;
+}
+
+.scoreboard th:after {
+    box-shadow: 0 1px 3px rgba(var(--highlight-color), .2) !important;
+}
+
+.loadingScreenMapMode {
+    background: rgba(var(--highlight-color)) !important;
+    color: rgba(var(--bg-darker-color)) !important;
+}
+
+.settingsCloseButton {
+    background: rgba(var(--bg-darker-color), .9) !important;
+    color: rgba(var(--text-color)) !important;
+}
+
+#settingsGamepadBindsButton {
+    background: rgba(var(--highlight-color)) !important;
+    color: rgba(var(--bg-darker-color)) !important;
+}
+
+.tabButton.activeTab {
+    background: rgba(var(--highlight-color)) !important;
+    box-shadow: 0 3px 0 rgba(var(--highlight-shading-dark), .8) !important;
+    color: rgba(var(--bg-darker-color)) !important;
+}
+
+:is(.authButton, .basicButton, .darkButton, .secondaryButton, .settingsBottomButton, .escapeBottomButton, .buttonEscape, .endscreenBackButton, .tabButton:not(.activeTab), .settingsSearchClear, .settingsCloseButton, .bindButton, .resetButton, .profileViewButton):not(.dangerButton):not(:disabled):hover {
+    background: rgba(var(--bg-lighter-color), .92) !important;
+    color: rgba(var(--text-color)) !important;
+}
+
+:is(.authButton, .basicButton, .darkButton, .secondaryButton, .settingsBottomButton, .escapeBottomButton, .buttonEscape, .endscreenBackButton, .tabButton, .settingsSearchClear, .settingsCloseButton, .bindButton, .resetButton, .playButton, .endscreenButton):focus-visible {
+    outline: 2px solid rgba(var(--highlight-color), .95) !important;
+    outline-offset: 2px;
+}
+
+:is(.authButton, .basicButton, .darkButton, .secondaryButton, .settingsBottomButton, .escapeBottomButton, .buttonEscape, .endscreenBackButton, .tabButton, .settingsSearchClear, .settingsCloseButton, .bindButton, .resetButton):disabled:not(.dangerButton) {
+    background: rgba(var(--bg-darker-color), .65) !important;
+    box-shadow: none !important;
+    color: rgba(var(--text-color), .45) !important;
+}
+
+.endscreenPlayAgain:hover {
+    background: rgba(var(--highlight-color)) !important;
+    color: rgba(var(--bg-darker-color)) !important;
+    filter: brightness(1.05);
+}
+
+#settingsGamepadBindsButton:hover {
+    filter: brightness(1.08);
+}
+
+.settingsSearchBox:focus-within {
+    background: rgba(var(--highlight-color), .12) !important;
+    box-shadow: inset 0 0 0 1px rgba(var(--highlight-color), .7) !important;
+}
+
+#modalHolder input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]):not([type=hidden]):not([type=color]),
+#modalHolder select,
+#modalHolder textarea,
+.settingsContainer input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]):not([type=hidden]):not([type=color]),
+.settingsContainer select,
+.settingsContainer textarea {
+    background-color: rgba(var(--bg-darker-color), .88) !important;
+    box-shadow: inset 0 0 0 1px rgba(var(--text-color), .1);
+    color: rgba(var(--text-color)) !important;
+}
+
+#modalHolder input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]):not([type=hidden]):not([type=color]):focus-visible,
+#modalHolder select:focus-visible,
+#modalHolder textarea:focus-visible,
+.settingsContainer input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=button]):not([type=submit]):not([type=reset]):not([type=hidden]):not([type=color]):focus-visible,
+.settingsContainer select:focus-visible,
+.settingsContainer textarea:focus-visible {
+    outline: 2px solid rgba(var(--highlight-color), .95) !important;
+    outline-offset: 1px;
+}
+
+#modalHolder input::placeholder,
+#modalHolder textarea::placeholder,
+.settingsContainer input::placeholder,
+.settingsContainer textarea::placeholder {
+    color: rgba(var(--text-color), .55) !important;
+}
+
+.playButton:focus-visible {
+    outline: 3px solid rgba(var(--highlight-color), .95) !important;
+}
