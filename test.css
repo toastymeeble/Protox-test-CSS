@@ -18290,16 +18290,16 @@ button:focus-within {
 
 .statsContainerTop {
     left: auto !important;
-    right: 2rem !important;
+    right: 3rem !important;
     text-align: right !important;
-    top: 2rem !important;
+    top: 6rem !important;
 }
 
 .statsContainer {
     left: auto !important;
-    right: 2rem !important;
+    right: 3rem !important;
     text-align: right !important;
-    top: 3rem !important;
+    top: 8rem !important;
 }
 
 .networkStatContainer {
